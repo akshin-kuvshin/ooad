@@ -1,16 +1,16 @@
-P.S. напоминаю, что подписывать графики нужно максимально ёмко😏
+P.S. напоминаю, что подписывать графики нужно максимально ёмко 😏
 
 (1) Диаграмма пакетов.
 - в центре пакет "СКУД" или "AccessControl":
 	*  класс "Controller" (или пакет обработки запроса доступа - "Access Request Process", а "Controller" и "Rule" внутри него)
 	*  пакет "Domain": классы "Staff", "Area", "Key", "Card", "Fingerprint"
- 
+
 зависимости:
 	*  "СКУД" ---> пакет "UI": класс "Point"
 	*  пакет "Monitor" ---> пакет "Journal" (можно как "Data Management"): класс "Event"
 	*  "СКУД" ---> "Journal" ("Data Management"): класс "Event"
-	(тут явная циклическая зависимость, не знаю что делать, поэтому оставляю на тебя😍)
- 
+	(тут явная циклическая зависимость, не знаю что делать, поэтому оставляю на тебя 😍)
+
 (2) Диаграмма компонентов.
 - <<component>> СКУД:
 	*  (<<component>> Controller - не уверен, что он не нужен)
@@ -24,7 +24,7 @@ P.S. напоминаю, что подписывать графики нужно
 предоставляемые интерфейсы:
 	*  IJournal { O- Monitor }
 требуемые интерфейсы:
-	*  IStuffRegistrate { )-[]-[] Administrate }
+	*  IStaffRegistrate { )-[]-[] Administrate }
 	*  IPoint { )-[]-[] Point }
 одновременно:
 	*  IGetAccessRequest { Point -(O- AccessRequestProcess }
