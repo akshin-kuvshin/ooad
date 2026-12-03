@@ -1,3 +1,5 @@
+// author: Danila "akshin_" Axyonov
+
 class Journal
 {
     private List<Event> events = new();

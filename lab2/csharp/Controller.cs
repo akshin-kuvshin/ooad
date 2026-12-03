@@ -1,3 +1,5 @@
+// author: Danila "akshin_" Axyonov
+
 class Controller
 {
     private Area area;

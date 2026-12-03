@@ -1,3 +1,5 @@
+// author: Danila "akshin_" Axyonov
+
 class Rule
 {
     private Area area;

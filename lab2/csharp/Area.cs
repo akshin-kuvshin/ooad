@@ -1,3 +1,5 @@
+// author: Danila "akshin_" Axyonov
+
 class Area
 {
     public string Name { get; set; }

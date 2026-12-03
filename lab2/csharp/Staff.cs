@@ -1,3 +1,5 @@
+// author: Danila "akshin_" Axyonov
+
 class Staff
 {
     public string Name { get; set; }

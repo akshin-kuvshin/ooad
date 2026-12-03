@@ -1,3 +1,5 @@
+// author: Danila "akshin_" Axyonov
+
 class Point
 {
     private Controller controller;

@@ -1,3 +1,5 @@
+<!-- author: Nikita "benchik_228" Terebinov -->
+
 ## (1) Анализ 2-ух существующих ресурсов
 
 ### 1.1 [Sigur](https://sigur.com)

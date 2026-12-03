@@ -1,3 +1,5 @@
+// author: Danila "akshin_" Axyonov
+
 class Card : Key
 {
     private static int nextID = 0;

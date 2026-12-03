@@ -1,3 +1,5 @@
+// author: Danila "akshin_" Axyonov
+
 class Event
 {
     public readonly Key Key_;

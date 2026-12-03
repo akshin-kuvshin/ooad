@@ -1,3 +1,5 @@
+// author: Danila "akshin_" Axyonov
+
 class Fingerprint : Key
 {
     public readonly string Hash;

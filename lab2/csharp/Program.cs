@@ -1,3 +1,5 @@
+// author: Danila "akshin_" Axyonov
+
 static class Program
 {
     public static void Main(string[] args)

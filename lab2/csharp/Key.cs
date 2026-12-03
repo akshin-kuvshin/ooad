@@ -1,3 +1,5 @@
+// author: Danila "akshin_" Axyonov
+
 abstract class Key
 {
     public readonly Staff Owner;
